@@ -1,0 +1,19 @@
+
+---
+
+### ✅ 2. `requirements.txt`
+
+```txt
+scikit-learn
+joblib
+pandas
+numpy
+matplotlib
+shap
+torch
+torchvision
+streamlit
+faiss-cpu
+transformers
+sentence-transformers
+opencv-python
